@@ -5,3 +5,4 @@ resources:
 - gotk-sync.yaml
 - portfolio.yaml
 - portfolio-image-repository.yaml
+- portfolio-image-policy.yaml
