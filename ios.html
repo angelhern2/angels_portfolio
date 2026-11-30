@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reggie's Maps | My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <h2>My Portfolio</h2>
+            <ul>
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Project Introduction -->
+        <section class="project-detail">
+           <a href="index.html#projects" class="back-link">
+                &larr; Back to Projects
+            </a>
+
+            <h1>Reggie's Maps</h1>
+
+            <p>
+                An iOS application developed using Swift
+                and SwiftUI, featuring a map-based
+                interface, location exploration, and
+                multiple navigation tabs.
+            </p>
+
+            <div class="technologies">
+                <span>Swift</span>
+                <span>SwiftUI</span>
+                <span>Xcode</span>
+                <span>iOS Development</span>
+            </div>
+        </section>
+
+        <!-- Project Overview -->
+        <section class="project-detail">
+            <h2>Project Overview</h2>
+
+            <p>
+                Reggie's Maps is an iOS application
+                designed to organize location-related
+                information into an accessible mobile
+                interface.
+            </p>
+
+            <p>
+                The application uses multiple SwiftUI
+                views to separate its features into
+                Home, Map, Dining, and Explore sections.
+                A tab-based navigation system allows
+                users to move between these screens.
+            </p>
+        </section>
+
+        <!-- Project Gallery -->
+        <section class="project-detail">
+            <h2>Project Gallery</h2>
+
+            <div class="slideshow">
+
+                <div class="slide active">
+                    <img src="images/reggie-home.png"
+                         alt="Reggie's Maps home screen">
+                    <p>Home Screen</p>
+                </div>
+
+                <div class="slide">
+                    <img src="images/reggie-map.png"
+                         alt="Reggie's Maps map interface">
+                    <p>Map Interface</p>
+                </div>
+
+                <div class="slide">
+                    <img src="images/reggie-contact.png"
+                         alt="Reggie's Maps contacts shortcut screen">
+                    <p>Contact Page</p>
+                </div>
+
+                <div class="slide">
+                    <img src="images/reggie-explore.png"
+                         alt="Reggie's Maps explore screen">
+                    <p>Explore Page</p>
+                </div>
+
+                <div class="slide-controls">
+                    <button class="prev-slide" type="button">
+                        &#10094; Previous
+                    </button>
+
+                    <span class="slide-counter"
+                          aria-live="polite">
+                        1 / 4
+                    </span>
+
+                    <button class="next-slide" type="button">
+                        Next &#10095;
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- System Architecture -->
+        <section class="project-detail">
+            <h2>System Architecture</h2>
+
+            <h3>SwiftUI User Interface</h3>
+            <p>
+                The application uses SwiftUI to
+                construct its user interface through
+                reusable views and declarative
+                layout components.
+            </p>
+
+            <h3>Tab-Based Navigation</h3>
+            <p>
+                A TabView organizes the application
+                into Home, Map, Dining, Contact and Explore
+                pages, allowing users to switch
+                between different features.
+            </p>
+
+            <h3>Map Interface</h3>
+            <p>
+                The map screen provides a visual
+                interface for displaying geographic
+                information and exploring locations
+                within the application.
+            </p>
+
+            <h3>Application Organization</h3>
+            <p>
+                Individual SwiftUI views separate
+                the application's screens and
+                responsibilities, helping keep
+                the code organized, readable,
+                and maintainable.
+            </p>
+        </section>
+
+        <!-- Technical Challenges -->
+        <section class="project-detail">
+            <h2>Technical Challenges</h2>
+
+            <h3>Managing Multiple Views</h3>
+            <p>
+                Organizing different application
+                screens requires a consistent
+                approach to navigation and
+                interface structure.
+            </p>
+
+            <h3>Building a Responsive Interface</h3>
+            <p>
+                Creating layouts with SwiftUI
+                involves arranging interface
+                components to work across
+                different screen sizes.
+            </p>
+
+            <h3>Integrating Map Functionality</h3>
+            <p>
+                Combining a map-based screen
+                with other application features
+                requires coordinating navigation
+                and user interface components.
+            </p>
+        </section>
+
+        <!-- Future Development -->
+        <section class="project-detail">
+            <h2>Future Development</h2>
+
+            <p>
+                Potential future improvements
+                include enhanced location search,
+                additional information about
+                destinations, and more interactive
+                map features.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>My Developer Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Algorithmic Trading System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <h2>My Portfolio</h2>
+            <ul>
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Project Introduction -->
+        <section class="project-detail">
+            <a href="index.html#projects" class="back-link">
+                &larr; Back to Projects
+            </a>
+
+            <h1>Algorithmic Trading System</h1>
+
+            <p>
+                A Python-based algorithmic trading system
+                developed to analyze market data, calculate
+                technical indicators, manage a portfolio,
+                and simulate trades using Alpaca's
+                paper trading environment.
+            </p>
+
+            <div class="technologies">
+                <span>Python</span>
+                <span>Alpaca API</span>
+                <span>Technical Analysis</span>
+                <span>Object-Oriented Programming</span>
+            </div>
+        </section>
+
+        <!-- SLIDESHOW SECTION-->
+    <section class="project-detail">
+    <div class="slideshow">
+        <div class="slide active">
+            <img src="images/overview.png"
+                 alt="Trading system overview">
+            <p>Trading System Overview</p>
+        </div>
+
+        <div class="slide">
+            <img src="images/indicators.png"
+                 alt="Technical indicators">
+            <p>Technical Indicators</p>
+        </div>
+
+        <div class="slide">
+            <img src="images/architecture.png"
+                 alt="System architecture">
+            <p>System Architecture</p>
+        </div>
+
+        <div class="slide-controls">
+            <button class="prev-slide" type="button">
+                &#10094; Previous
+            </button>
+            <span class="slide-counter" aria-live="polite">
+                1 / 3
+            </span>
+            <button class="next-slide" type="button">
+                Next &#10095;
+            </button>
+        </div>
+    </div>
+</section>
+
+
+        <!-- Project Overview -->
+        <section class="project-detail">
+            <h2>Project Overview</h2>
+            <p>
+                This project explores the development of
+                an automated trading platform with separate
+                components for market data, portfolio
+                management, trade execution, and strategy
+                evaluation.
+            </p>
+        </section>
+
+        <!-- Architecture -->
+        <section class="project-detail">
+        <h2>System Architecture</h2>
+
+        <p>
+            The trading system follows a modular,
+            object-oriented design. Individual Python
+            classes manage market data, portfolio
+            tracking, trading operations, and
+            execution history.
+        </p>
+
+        <h3>Market Data</h3>
+        <p>
+            The AlpacaMarketData class retrieves
+            financial quotes and historical price
+            data through the Alpaca API.
+            This data supports technical analysis
+            and strategy evaluation.
+        </p>
+
+        <h3>Portfolio Management</h3>
+        <p>
+            The Portfolio, Position, and Lot
+            classes maintain portfolio information,
+            including holdings, transaction lots,
+            average cost basis, and position values.
+        </p>
+
+        <h3>Trade Execution</h3>
+        <p>
+            The PaperBroker class interfaces with
+            Alpaca's paper trading environment.
+            The Execution and ExecutionHistory
+            classes represent and track trades
+            and their associated records.
+        </p>
+
+        <h3>Technical Analysis</h3>
+        <p>
+            Technical indicators and trading
+            strategies are organized into separate
+            modules to keep calculations independent
+            from trading decisions.
+        </p>
+         </section>
+
+         
+
+        <!-- Technical Challenges -->
+        <section class="project-detail">
+            <h2>Technical Challenges</h2>
+
+            <h3>Separating System Responsibilities</h3>
+            <p>
+                The application separates portfolio
+                management, market data retrieval,
+                and trading operations into independent
+                components. This organization supports
+                easier testing, maintenance, and
+                future development.
+            </p>
+
+            <h3>Managing Transaction History</h3>
+            <p>
+                The system models individual transaction
+                lots and maintains execution records,
+                allowing portfolio calculations and
+                historical activity to be handled
+                separately.
+            </p>
+
+            <h3>Processing Financial Market Data</h3>
+            <p>
+                Historical market data is used to
+                calculate technical indicators and
+                evaluate trading signals.
+                Separating data retrieval from analysis
+                helps keep the system extensible.
+            </p>
+        </section>
+
+
+        <!-- Future Development -->
+        <section class="project-detail">
+            <h2>Future Development</h2>
+            <p>
+                Planned improvements include incorporating
+                machine learning models, financial news
+                analysis, and more advanced strategy
+                evaluation.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>My Developer Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

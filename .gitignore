@@ -1,0 +1,52 @@
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.kubeconfig
+kubeconfig
+k3s.yaml
+
+# Cloudflare credentials
+cert.pem
+*cloudflared*credentials*.json
+
+# Kubernetes secrets and backups
+secrets.yaml
+secrets.yml
+*-secret.yaml
+*-secret.yml
+*.tar.gz
+*.bak
+*.db
+*.db-wal
+*.db-shm
+
+# Dependencies
+node_modules/
+
+# Python files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Temporary files
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+
+# Build output (if generated)
+dist/
+build/
+coverage/

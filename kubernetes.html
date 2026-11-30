@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kubernetes Cluster | My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <h2>My Portfolio</h2>
+            <ul>
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Project Introduction -->
+        <section class="project-detail">
+            <a href="index.html#projects" class="back-link">
+                &larr; Back to Projects
+            </a>
+
+            <h1>Raspberry Pi Kubernetes Cluster</h1>
+
+            <p>
+                A multi-node Kubernetes cluster built
+                using Raspberry Pi hardware to explore
+                container orchestration, Linux system
+                administration, networking, and
+                application deployment.
+            </p>
+
+            <div class="technologies">
+                <span>Linux</span>
+                <span>Kubernetes</span>
+                <span>Docker</span>
+                <span>Raspberry Pi</span>
+                <span>Helm</span>
+                <span>Rancher</span>
+                <span>Nginx</span>
+            </div>
+        </section>
+
+        <!-- Project Overview -->
+        <section class="project-detail">
+            <h2>Project Overview</h2>
+
+            <p>
+                This project involved building a
+                Kubernetes cluster using multiple
+                Raspberry Pi computers.
+            </p>
+
+            <p>
+                The cluster consists of a control
+                plane and worker nodes, allowing
+                containerized applications to be
+                managed across multiple devices.
+            </p>
+
+            <p>
+                The project provided hands-on
+                experience with Linux configuration,
+                remote administration, Kubernetes
+                deployment, container networking,
+                and application hosting.
+            </p>
+        </section>
+
+        <!-- Project Gallery -->
+        <section class="project-detail">
+            <h2>Project Gallery</h2>
+
+            <div class="slideshow">
+
+                <div class="slide active">
+                    <img src="images/kubernetes-hardware.png"
+                         alt="Raspberry Pi cluster hardware">
+                    <p>Raspberry Pi Cluster Hardware</p>
+                </div>
+
+                <div class="slide">
+                    <img src="images/kubernetes-nodes.png"
+                         alt="Kubernetes cluster nodes">
+                    <p>Kubernetes Node Configuration</p>
+                </div>
+
+                <div class="slide">
+                    <img src="images/kubernetes-rancher.png"
+                         alt="Rancher dashboard">
+                    <p>Rancher Cluster Management</p>
+                </div>
+
+                <div class="slide">
+                    <img src="images/kubernetes-deployment.png"
+                         alt="Containerized web application">
+                    <p>Web Application Deployment</p>
+                </div>
+
+                <div class="slide-controls">
+                    <button class="prev-slide" type="button">
+                        &#10094; Previous
+                    </button>
+
+                    <span class="slide-counter"
+                          aria-live="polite">
+                        1 / 4
+                    </span>
+
+                    <button class="next-slide" type="button">
+                        Next &#10095;
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- System Architecture -->
+        <section class="project-detail">
+            <h2>System Architecture</h2>
+
+            <h3>Cluster Hardware</h3>
+            <p>
+                The cluster uses Raspberry Pi
+                computers as a distributed computing
+                environment, with a dedicated
+                control plane and multiple
+                worker nodes.
+            </p>
+
+            <h3>Linux Operating System</h3>
+            <p>
+                Raspberry Pi OS Lite provides
+                the operating environment.
+                Headless configuration and SSH
+                enable remote system administration.
+            </p>
+
+            <h3>Kubernetes Orchestration</h3>
+            <p>
+                Kubernetes manages containerized
+                workloads across the cluster.
+                The control plane coordinates
+                cluster resources while worker
+                nodes provide computing capacity.
+            </p>
+
+            <h3>Rancher Management</h3>
+            <p>
+                Rancher was installed using Helm
+                to provide a graphical interface
+                for Kubernetes cluster management.
+            </p>
+
+            <h3>Application Deployment</h3>
+            <p>
+                An Nginx-based web application
+                was deployed using Kubernetes
+                configuration files, services,
+                and persistent storage.
+            </p>
+
+            <h3>Networking</h3>
+            <p>
+                Kubernetes services, NodePort,
+                and Ingress configuration were
+                explored to provide access
+                to applications running
+                inside the cluster.
+            </p>
+        </section>
+
+        <!-- Technical Challenges -->
+        <section class="project-detail">
+            <h2>Technical Challenges</h2>
+
+            <h3>Configuring Multiple Devices</h3>
+            <p>
+                Building a multi-node cluster
+                required setting up individual
+                Raspberry Pi devices, configuring
+                network connectivity, and
+                establishing remote SSH access.
+            </p>
+
+            <h3>Cluster Initialization</h3>
+            <p>
+                Kubernetes was initialized using
+                kubeadm, with worker nodes joining
+                the control plane to form a
+                functioning cluster.
+            </p>
+
+            <h3>Container Networking</h3>
+            <p>
+                Making applications accessible
+                required understanding Kubernetes
+                services, port exposure, and
+                Ingress routing.
+            </p>
+
+            <h3>Persistent Storage</h3>
+            <p>
+                Kubernetes persistent volumes
+                were explored to provide storage
+                for application data outside
+                the lifecycle of individual pods.
+            </p>
+        </section>
+
+        <!-- Future Development -->
+        <section class="project-detail">
+            <h2>Future Development</h2>
+
+            <p>
+                Potential improvements include
+                automated application deployments,
+                monitoring and logging,
+                more advanced load balancing,
+                and improved external access
+                to hosted applications.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>My Developer Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
