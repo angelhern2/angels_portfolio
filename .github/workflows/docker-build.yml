@@ -41,6 +41,6 @@ jobs:
           file: ./Dockerfile
           platforms: linux/arm64
           push: true
-          tags: angelhern2/angelsportfolio:sha-${{ github.sha }}
+          tags: angelhern2/angelsportfolio:main-${{ github.sha }}-${{ github.run_number }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
