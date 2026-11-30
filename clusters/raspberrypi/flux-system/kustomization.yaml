@@ -6,3 +6,4 @@ resources:
 - portfolio.yaml
 - portfolio-image-repository.yaml
 - portfolio-image-policy.yaml
+- portfolio-image-automation.yaml

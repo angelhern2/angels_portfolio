@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
         - name: portfolio
-          image: angelhern2/angelsportfolio:1.0
+          image: angelhern2/angelsportfolio:1.0 # {"$imagepolicy": "flux-system:portfolio"}
           ports:
             - containerPort: 80
