@@ -1,4 +1,3 @@
-
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -15,6 +14,6 @@ spec:
     spec:
       containers:
         - name: portfolio
-          image: angelhern2/angelsportfolio:1.0 # {"$imagepolicy": "flux-system:portfolio"}
+          image: angelhern2/angelsportfolio:main-ebe0f21292bd72cc5277414cdb8c0b714affcf81-8 # {"$imagepolicy": "flux-system:portfolio"}
           ports:
             - containerPort: 80
