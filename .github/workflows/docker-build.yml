@@ -5,6 +5,13 @@ on:
   push:
     branches:
       - main
+    paths:
+      - '*.html'
+      - '*.css'
+      - '*.js'
+      - 'images/**'
+      - 'Dockerfile'
+      - '.github/workflows/docker-build.yml'
   workflow_dispatch:
 
 permissions:
